@@ -1,5 +1,69 @@
 [
  {
+  "id": "ts-2027-01-27-instil",
+  "title": "Instil",
+  "date": "2027-01-27",
+  "time": "12:30 PM – 1:30 PM GMT",
+  "venue": "Ormeau Labs, 18 Ormeau Ave, Belfast",
+  "tag": "Community Event",
+  "tagType": "in-person",
+  "audience": "Open to all",
+  "description": "A lunchtime session at Ormeau Labs. Details to follow on the event page.",
+  "link": "https://luma.com/d4w9122n",
+  "private": false,
+  "surfaces": [
+   "techstars"
+  ]
+ },
+ {
+  "id": "ts-2026-12-15-ai-at-shirt-in-a-box",
+  "title": "How we implement AI at Shirt in a Box",
+  "date": "2026-12-15",
+  "time": "5:30 PM – 7:30 PM GMT",
+  "venue": "Ormeau Labs, 18 Ormeau Ave, Belfast (side entrance via Apsley Street)",
+  "tag": "Community Event",
+  "tagType": "in-person",
+  "audience": "Business owners and ecommerce founders",
+  "description": "Shirt in a Box is a Belfast ecommerce business that now runs day to day on AI: customer service, marketing and admin all run on tools the team built themselves. Founder Rory McLaughlan shows how they did it, live on screen: the actual setup, what worked, what didn't, and what you could copy in your own business. Sponsored by Barclays Eagle Labs, supported by Ormeau Labs.",
+  "link": "https://luma.com/0tv1jiw4",
+  "private": false,
+  "surfaces": [
+   "techstars"
+  ]
+ },
+ {
+  "id": "ts-2026-12-10-builders-night",
+  "title": "Builders Night",
+  "date": "2026-12-10",
+  "time": "5:30 PM – 7:30 PM GMT",
+  "venue": "Ormeau Labs, 18 Ormeau Ave, Belfast",
+  "tag": "Community Event",
+  "tagType": "in-person",
+  "audience": "AI builders and the curious",
+  "description": "Builders Night is back, with Belfast Builds AI at Ormeau Labs. This month's brief is Then vs. Now: bring one real task from your work or life, show how you used to do it, then run the AI-powered version live in about five minutes. No slide decks, any tool goes. Not demoing? Come along to watch, swap ideas and meet Belfast's AI builder community.",
+  "link": "https://luma.com/su5ehvlb",
+  "private": false,
+  "surfaces": [
+   "techstars"
+  ]
+ },
+ {
+  "id": "ts-2026-12-02-impromptu-christmas-party",
+  "title": "Impromptu Christmas Party",
+  "date": "2026-12-02",
+  "time": "5:30 PM – 7:30 PM GMT",
+  "venue": "Ormeau Labs, 18 Ormeau Ave, Belfast",
+  "tag": "Community Event",
+  "tagType": "in-person",
+  "audience": "The creative community",
+  "description": "A seasonal special at Ormeau Labs: an evening of fireside chats, community demos, networking, food and drinks, with people from across the creative community sharing what they have been working on. Want to demo? Bring a URL on the night and show what you have made, finished or not.",
+  "link": "https://luma.com/s3fbags5",
+  "private": false,
+  "surfaces": [
+   "techstars"
+  ]
+ },
+ {
   "id": "fl-2026-11-03-iod-governance",
   "title": "Governance That Helps Founders Scale",
   "date": "2026-11-03",
